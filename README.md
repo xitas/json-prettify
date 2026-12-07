@@ -12,7 +12,7 @@
   <a href="https://xitas.github.io/json-prettify/"><strong>Try it live</strong></a>
   ·
   <a href="https://github.com/xitas/json-prettify/actions/workflows/test.yml"><img src="https://github.com/xitas/json-prettify/actions/workflows/test.yml/badge.svg" alt="Tests"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555555" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-555555" alt="License: PolyForm Noncommercial"></a>
 </p>
 
 <picture>
@@ -161,4 +161,9 @@ Issues and pull requests are welcome. Please keep to the project's style:
 
 ## License
 
-[MIT](LICENSE) © 2026 xitas
+JSON Prettify is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE). © 2026 xitas
+
+- **Free for personal and other non-commercial use**, including by schools, charities, research groups and public bodies.
+- **Commercial use needs permission.** To ask about it, [open a GitHub issue](https://github.com/xitas/json-prettify/issues).
+
+Versions up to and including v1.0.0 (commit ce8d862) were released under the MIT License.

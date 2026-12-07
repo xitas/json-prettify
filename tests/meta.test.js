@@ -55,6 +55,11 @@ test('structured data is valid JSON describing the WebApplication', () => {
   assert.equal(data['@type'], 'WebApplication');
   assert.equal(data.url, SITE);
   assert.equal(data.name, 'JSON Prettify');
+  // The same license as package.json and LICENSE.
+  const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
+  assert.equal(pkg.license, 'PolyForm-Noncommercial-1.0.0');
+  assert.equal(data.license, 'https://polyformproject.org/licenses/noncommercial/1.0.0/');
+  assert.match(fs.readFileSync(path.join(ROOT, 'LICENSE'), 'utf8'), /^Required Notice: Copyright \(c\) 2026 xitas\r?\n\r?\n# PolyForm Noncommercial License 1\.0\.0\r?\n/);
 });
 
 test('robots.txt points to the sitemap, which lists the site', () => {

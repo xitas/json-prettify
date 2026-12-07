@@ -10,9 +10,9 @@
 'use strict';
 
 // <files> written by scripts/build-sw.mjs; do not edit by hand
-var VERSION = "51551abf6dc6";
+var VERSION = "bce0981b7afc";
 var FILES = {
-  "index.html": "91fc87dc160d416d",
+  "index.html": "554990385d8426f6",
   "manifest.webmanifest": "ac9f07dfec5bce3d",
   "assets/css/style.css": "5e01121a47706a7e",
   "assets/js/app.js": "bf67cfb328c894ca",
